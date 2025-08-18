@@ -1,4 +1,5 @@
 # Outsource MCP
+[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/gwbischof/outsource-mcp)](https://archestra.ai/mcp-catalog/gwbischof__outsource-mcp)
 
 An MCP (Model Context Protocol) server that enables AI applications to outsource tasks to various model providers through a unified interface.
 
