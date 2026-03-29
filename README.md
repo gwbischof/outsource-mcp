@@ -10,6 +10,10 @@ An MCP (Model Context Protocol) server that enables AI applications to outsource
 Compatible with any AI tool that supports the Model Context Protocol, including Claude Desktop, Cline, and other MCP-enabled applications.
 Built with [FastMCP](https://github.com/mcp/fastmcp) for the MCP server implementation and [Agno](https://github.com/agno-agi/agno) for AI agent capabilities.
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/gwbischof-outsource-mcp).
+
 ## Features
 
 - 🤖 **Multi-Provider Support**: Access 20+ AI providers through a single interface
